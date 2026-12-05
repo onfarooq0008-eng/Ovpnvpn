@@ -16,7 +16,7 @@ def appVersionName = (project.findProperty('appVersionName') ?: '1.0.0').toStrin
 
 android {
     namespace 'com.indiavpn.lite'
-    compileSdk 36
+    compileSdk 37
 
     defaultConfig {
         applicationId "com.indiavpn.lite"
